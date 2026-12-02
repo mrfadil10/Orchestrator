@@ -106,7 +106,7 @@ ls -la
 
 ## Author
 
-**Mohammed Fadil** — DevOps / Infrastructure Engineer
+**Mohammed Fadil**
 
 [![GitHub](https://img.shields.io/badge/GitHub-mrfadil10-181717?style=flat-square&logo=github)](https://github.com/mrfadil10)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Fadil-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mohammed-fadil-38616618b/)
